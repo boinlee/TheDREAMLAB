@@ -71,7 +71,7 @@ window.DREAMLAB_SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_...';
 ├── index.html          # 메인 페이지 및 일반 문의
 ├── shop.html           # 업종별 상품 목록·간편 견적
 ├── cart.html           # 장바구니·견적 문의·인쇄
-├── about.html          # 회사 소개·사업자등록증
+├── about.html          # 회사 소개
 ├── blog.html           # 콘텐츠
 ├── privacy.html        # 개인정보처리방침
 ├── terms.html          # 이용약관
